@@ -2,7 +2,7 @@
 
 ![alt Hackerrank 10 Days of Javascript](screenshot/Hackerrank_10_Days_of_Javascript.png)
 
-The following table contains ordered list of solutions.
+The following table contains an ordered list of solutions.
 
 | Challenge | Solution |
 | --- | --- |
